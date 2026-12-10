@@ -1,0 +1,6 @@
+{
+  "name": "MAISON VÉRA — Luxury Women's Fashion",
+  "description": "Contemporary women's fashion house offering tailored outerwear, silk dresses, cashmere knitwear, and editorial collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
